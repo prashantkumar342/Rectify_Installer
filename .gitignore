@@ -36,3 +36,5 @@ Resources/DoNotBuild.txt
 !Rectify11Installer/Resources/NSudoL.exe
 !Rectify11Installer/Resources/Rectify11TrayTool.exe
 !Rectify11Installer/Resources/ResourceHacker.exe
+config.bat
+node_modules
